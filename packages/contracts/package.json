@@ -1,0 +1,6 @@
+{
+  "name": "enak-fnb-contracts",
+  "version": "0.1.0",
+  "description": "Shared contracts between frontend and backend",
+  "private": true
+}
