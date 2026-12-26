@@ -1,0 +1,19 @@
+{
+  "name": "enak-fnb",
+  "version": "0.1.0",
+  "description": "Enak FnB cafe/restaurant management and ordering system",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
